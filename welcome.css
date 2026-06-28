@@ -1,0 +1,47 @@
+@font-face {
+    font-family: "MyFont";
+    src: url("fonts/Green\ Energy.ttf") format("truetype");
+}
+
+#login {
+    margin: 0;
+  position: absolute;
+  top: 55%;
+  left: 50%;
+  -ms-transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%);
+  border-radius: 40px;
+  height: 60px;
+  width: 150px;
+  font-size: 200%;
+  font-family: "MyFont";
+  border-color: #219E3D;
+  background-color: black;
+  color: white;
+  border-width: 3px;
+
+}
+
+
+body {
+  
+    overflow: hidden;
+    background-image: url("monster-1782384404946-5145.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: 100% 15%;
+
+}
+
+
+
+#follower {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  width: 28px;
+  pointer-events: none;
+}
+
+* {
+    cursor: none !important;
+}

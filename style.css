@@ -1,0 +1,70 @@
+ul {
+    position: fixed;
+    top: 90%;
+}
+
+#follower {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  width: 28px;
+  pointer-events: none;
+  z-index: 999999;
+}
+
+* {
+    cursor: none;
+     cursor: none !important;
+}
+
+#drag {
+  position: absolute;
+  z-index: 9;
+  background-color: #f1f1f1;
+  border: 1px solid #d3d3d3;
+  text-align: center;
+}
+
+#example {
+  padding: 10px;
+  cursor: move;
+  z-index: 10;
+  background-color: #2196F3;
+  color: #fff;
+}
+
+#box {
+    width: 150px;
+    height: 150px;
+    background: dodgerblue;
+    position: absolute;
+    left: 100px;
+    top: 100px;
+    cursor: grab;
+    border-radius: 10px;
+    z-index: 4;
+}
+
+body {
+  user-select: none;
+}
+
+#close {
+  z-index: 99;
+}
+
+#gg{
+  pointer-events: none;
+}
+
+.topbar {
+  text-align: right;
+  display: flex;
+  position: relative;
+  bottom: 90%;
+  background-color: rgba(11, 104, 31, 0.85);
+  
+}
+
+#name {
+  text-align: center;
+}
